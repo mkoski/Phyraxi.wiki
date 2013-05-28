@@ -21,7 +21,7 @@
 * Generates a galaxy of given size (number of star systems)
 * Different star types (size, spectral type, luminosity), according to Hertzsprung-Russell diagram
 * Different system types: single, binary, trinary, quadruple (, quintuple, sextuple?)
-* Systems consist of a main and possible companion, both main and companion possibly a binary pair
+* Systems consist of a main star and (a) possible companion(s), both main and companion(s) possibly a binary pair - ie. a hierarchy of single or binary stars
 * Somewhat realistic statistical distribution
 * Coordinates should be somewhat flat (X/Y axis), but minor Z variations would be a plus in case 3D is ever wanted
 * Should clutter stars to "local groups" to give birth "strategic bottle necks" between groups in the map
