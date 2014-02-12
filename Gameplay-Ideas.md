@@ -1,10 +1,10 @@
 # Assumptions (somewhat) set in stone
 
 * game is turn-based
-** later on, real-time "battle resolvers" (ie. tactical sub-game) may stray from this
+ * later on, real-time "battle resolvers" (ie. tactical sub-game) may stray from this
 * species/civilizations/factions/whatever (should agree on a term and use it consistently!) start controlling a single planet, ie. homeworld, and have no contact with others
 * managing units, troops etc. should be minimized - apart from "special" single units (probes, scouts, colony ships), units should move as fleets and armies
-** even colony ships could be abstracted, have colonization be a "mega-project" (comparable to Civ "wonders") that is constructed on a planet with a supply line to the target planet
+ * even colony ships could be abstracted, have colonization be a "mega-project" (comparable to Civ "wonders") that is constructed on a planet with a supply line to the target planet
 
 # Planet management
 
