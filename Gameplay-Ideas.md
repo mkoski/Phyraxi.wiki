@@ -10,7 +10,7 @@
 
 * balance between abstraction and boredom must be kept in mind - it's easy to come up with working, pseudo-realistic game mechanics, which work but feel like a spreadsheet
 * also, aiming for realism can easily get out of hand and make the game seem intangible!
-** favor board game feel: points, counters, markers, units and other game-like concepts are tangible, accurate statistics are not
+ * favor board game feel: points, counters, markers, units and other game-like concepts are tangible, accurate statistics are not
 
 ## Population
 
@@ -35,3 +35,29 @@ For example, with 2% growth, going up a population point takes roughly 116 years
  * overpopulation (ie. population growing over sustainable limits, or hard limits set by life support) should automatically migrate - planet screen should clearly indicate when such emigration pressure is in effect!
 * player could set different factors to encourage emigration/immigration?
  * tax rates? or if we don't want to go into setting per-planet tax-rates, have a "tax-exemption threshold" that allows small colonies under the threshold to attract immigrants
+
+## Industrial production
+
+* production points (PPs from now on) should be determined by:
+ 1. population points
+ 1. tech level (probably esp. certain production and materials related technology categories?)
+ 1. mineral resources
+ 1. improvements built
+* PPs are divided to two production queues and number of investment/upkeep budgets (sliders?):
+ 1. unit production
+ 1. improvement/infrastructure production
+ 1. planetary budgeting: research, agriculture, defense, happiness
+
+### Unit/improvement production
+
+## Research
+
+Research points (RP) produced should depend on:
+ 1. population points
+ 1. allocated PPs
+ 1. improvements
+
+## Agriculture
+
+## Planetary defense
+
