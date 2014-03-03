@@ -11,6 +11,11 @@
 * balance between abstraction and boredom must be kept in mind - it's easy to come up with working, pseudo-realistic game mechanics, which work but feel like a spreadsheet
 * also, aiming for realism can easily get out of hand and make the game seem intangible!
  * favor board game feel: points, counters, markers, units and other game-like concepts are tangible, accurate statistics are not
+* most production-improving improvements need to be "activated", ie. "worked by colonists" similarly to Civ hexes
+
+## Upkeep
+
+Empire upkeep should be enough of a burden to make other than "wide empire" tactics viable, but not too high to still keep it an option. Since upkeep models trade and support network, governance etc., it should rise with the number of colonies and also with distance from the home world.
 
 ## Population
 
@@ -42,7 +47,7 @@ For example, with 2% growth, going up a population point takes roughly 116 years
  1. population points
  1. tech level (probably esp. certain production and materials related technology categories?)
  1. mineral resources
- 1. improvements built
+ 1. improvements built (need to be activated, ie. have an allocated "colonist")
 * PPs are divided to two production queues and number of investment/upkeep budgets (sliders?):
  1. unit production
  1. improvement/infrastructure production
@@ -59,5 +64,15 @@ Research points (RP) produced should depend on:
 
 ## Agriculture
 
+Agricultural production should be determined by:
+* planet biosphere
+* agricultural tech level
+* active agricultural improvements
+
 ## Planetary defense
 
+# Unit movement
+
+* as said earlier, fleet/army movement, only special units moved independently
+* concept of "fuel" should be abstracted away, instead have an operational range dependent on technology
+ * ships can only enter star systems within operational range from nearest own/allied colony or outpost
