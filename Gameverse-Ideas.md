@@ -2,6 +2,17 @@ Scribble down ideas for the game universe here!
 
 # Species
 
+## Precursors/Ancients, "The Phyraxi"
+
+* non-playable mysterious species, that's gone missing
+* may or may not return in one of many variants:
+ * xenophobic purge: they return to cleanse potential rivals
+ * arrogant overlords: they return to the "galactic seat" and demand lesser species submit to their rule
+ * isolationists: they've sealed themselves in concealed Dyson Spheres or an artificial "pocket universe"
+* instead of the Phyraxi returning, their ancient nemesis returns to cleanse the galaxy:
+ * see "xenophobic purge", but with Phyraxi a victim of the previous purge - may or may not return from hiding to assist?
+ * see "arrogant overlords": this time the nemesis returns to rule instead of purge
+
 ## The Obligatory "Bugs"
  * think Starship Trooper and "roaches" from Warhead
  * fast population growth
