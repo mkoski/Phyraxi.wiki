@@ -13,6 +13,7 @@
  * favor board game feel: points, counters, markers, units and other game-like concepts are tangible, accurate statistics are not
 * most production-improving improvements need to be "activated", ie. "worked by colonists" similarly to Civ hexes
 * population happiness/discontent left out (at least for now)?
+* no production queues? industry generates "production points" (perhaps a "waste percentage" for accumulation, that can be reduces with tech etc?) which are expended to "buy" improvements, units and such - improvements etc. can affect where things can be built, eg. no ships can be deployed at systems without a star dock
 
 ## Upkeep
 
@@ -54,12 +55,27 @@ Population growth rate should be based on several factors:
 
 As a rule of thumb, growth should be 1.5% to 3% in "normal conditions" for Humans and comparable species.
 
+### Population, alternative idea
+
+Population points are more abstract: 1 = hundreds, 2 = thousands, 3 = tens of thousands, etc. Excess food is turned into "population points" used to increase population?
+
+* colonization starts by building an outpost (pop. 1)
+* outpost can be expanded by spending production points (or food, if naturally habitable)
+* after expansion, outpost has pop. 2, gets specialization:
+ * naval outpost (extend detection radius, resupply ships, minor defense bonus)
+ * trading outpost (exploit luxury resources, minor economy bonus?)
+ * mining outpost (exploit mineral resources, minor production bonus?)
+* pop. 2 outpost can be expanded or grow into a full-fledged colony, pop. 3
+ * specialization gets turned into an improvement?
+
 ## Migration
 
 * what should the mechanism be - automatic, somewhat abstract, or concrete population movement initiated by the player?
  * overpopulation (ie. population growing over sustainable limits, or hard limits set by life support) should automatically migrate - planet screen should clearly indicate when such emigration pressure is in effect!
 * player could set different factors to encourage emigration/immigration?
  * tax rates? or if we don't want to go into setting per-planet tax-rates, have a "tax-exemption threshold" that allows small colonies under the threshold to attract immigrants
+
+
 
 ## Industrial production
 
